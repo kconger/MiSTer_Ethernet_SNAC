@@ -386,6 +386,9 @@
   )
 
   (gr_rect (start 144.976302 76.2) (end 183.668723 101.6) (layer "Edge.Cuts") (width 0.1) (fill none) (tstamp 5f08599f-6dfc-43b4-91c3-2b5cf3be6bb9))
+  (gr_text "MiSTer Ethernet SNAC" (at 154.313621 99.411828) (layer "B.SilkS") (tstamp 87ec5c4f-afe9-416f-88c1-01b111844866)
+    (effects (font (size 1 1) (thickness 0.15)) (justify mirror))
+  )
   (gr_text "MiSTer Ethernet SNAC" (at 153.810791 77.405948) (layer "F.SilkS") (tstamp 1fd7ae2f-4450-4b2b-91e1-7176bbd1c0a8)
     (effects (font (size 1 1) (thickness 0.15)))
   )

@@ -1,5 +1,3 @@
-#MiSTer Ethernet SNAC
+# MiSTer Ethernet SNAC
 
-Used by WIP SparcStation Core by @Grabulosaure
-
-Requires a LAN8720 Module.
+Used by WIP SparcStation Core by @Grabulosaure, requires a LAN8720 Module.
